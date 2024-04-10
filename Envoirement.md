@@ -24,17 +24,18 @@ Recordar que para sistemas operativos  Windows es necesario agregar un paso extr
 C:\MinGW\bin
 ```
 
- 
 
 Busca el archivo 
-
+![](https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/make_file.png)
 renómbralo
 
+![](https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/rename.png)
 
 ```
 C:\MinGW\bin\make
 ```
 
+![](https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/var_env.png)
 ## Corriendo un programa
 
 ```Makefile
