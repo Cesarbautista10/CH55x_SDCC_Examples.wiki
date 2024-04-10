@@ -1,14 +1,7 @@
-CH552 - Guía de Uso con SDCC
+# CH552 - Guía de Uso con SDCC
 
 
-
-Propiedad de CesarBautista10
-
-18, ene, 2024
-Visto por 4 personas
-Este repositorio proporciona información y herramientas para el desarrollo de software embebido utilizando el microcontrolador CH552. Dado su tamaño compacto y bajo costo, el CH552 es una excelente opción para proyectos embebidos.
-
-Instalación del Compilador para CH552
+## Instalación del Compilador para CH552
 Siga los pasos a continuación para instalar las herramientas necesarias:
 
 1. Instalación de Git para Windows
@@ -23,30 +16,28 @@ Instale MinGW, que es un conjunto de herramientas para el desarrollo de software
 4. Instalación de WCHPTOOL
 WCHPTOOL es una herramienta utilizada para la programación del CH552. Asegúrese de instalarlo correctamente.
 
-Configura MAKE
+## Configura MAKE
 Recordar que para sistemas operativos  Windows es necesario agregar un paso extra y es abrir el entorno de variable -> Editar variable de entorno
 
 
-
+```
 C:\MinGW\bin
-Open entorn.png
-entorn.png
+```
+
  
 
 Busca el archivo 
 
-Open file.png
-file.png
 renómbralo
 
 
-
+```
 C:\MinGW\bin\make
-Open rename.png
-rename.png
-Corriendo un programa
+```
 
+## Corriendo un programa
 
+```Makefile
 # ===================================================================================
 # Project:  
 # Author:  CésarBautista
@@ -116,11 +107,11 @@ clean: removetemp
 	@$(CLEAN)
 	@rm -f $(TARGET).hex $(TARGET).bin
  
-
+```
  
 
 
-
+```c
 // Blink an LED connected to pin 1.7
 #include "src/config.h"                     // user configurations
 #include "src/system.h"                     // system functions
@@ -139,5 +130,5 @@ void main() {
         DLY_ms(1000);
     }
 }
- 
+```
 
