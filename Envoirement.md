@@ -1,33 +1,31 @@
-# CH552 - Guía de Uso con SDCC
 
+# CH552 - Usage Guide with SDCC
 
-## Instalación del Compilador para CH552
-Siga los pasos a continuación para instalar las herramientas necesarias:
+## Compiler Installation for CH552
+Follow the steps below to install the necessary tools:
 
-1. Instalación de Git para Windows
-Descargue e instale Git para Windows desde el sitio oficial de Git.
+1. Installing Git for Windows
+Download and install Git for Windows from the official Git website.
 
-2. Instalación de SDCC
-Descargue e instale SDCC versión actualizada. Puede encontrar la última versión en la página de descargas de SDCC.
+2. Installing SDCC
+Download and install the latest version of SDCC. You can find the latest version on the SDCC downloads page.
 
-3. Instalación de MinGW
-Instale MinGW, que es un conjunto de herramientas para el desarrollo de software en Windows. Puede descargar el instalador desde el sitio oficial de MinGW.
+3. Installing MinGW
+Install MinGW, which is a set of tools for software development on Windows. You can download the installer from the official MinGW website.
 
-4. Instalación de WCHPTOOL
-WCHPTOOL es una herramienta utilizada para la programación del CH552. Asegúrese de instalarlo correctamente.
+4. Installing WCHPTOOL
+WCHPTOOL is a tool used for programming the CH552. Make sure to install it correctly.
 
-## Configura MAKE
-Recordar que para sistemas operativos  Windows es necesario agregar un paso extra y es abrir el entorno de variable -> Editar variable de entorno
-
+## Configuring MAKE
+Remember that for Windows operating systems, an extra step is necessary, which is to open the environment variable -> Edit environment variable
 
 ```
 C:\MinGW\bin
 ```
 
-
-Busca el archivo 
+Locate the file
 <img src="https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/make_file.png" alt="">
-renómbralo
+rename it
 
 <img src="https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/rename.png" alt="">
 
@@ -35,8 +33,8 @@ renómbralo
 C:\MinGW\bin\make
 ```
 <img src="https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/var_env.png" alt="">
-## Corriendo un programa
 
+## Running a Program
 ```Makefile
 # ===================================================================================
 # Project:  
