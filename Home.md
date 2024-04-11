@@ -1,4 +1,4 @@
-<div centeralign="center">
+<div align="center">
 <img src="https://raw.githubusercontent.com/Cesarbautista10/CH55x_SDCC_Examples/main/Images/ch552.webp" alt="Image Description" width="50%">
 </div >
 
